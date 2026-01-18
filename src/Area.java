@@ -5,7 +5,7 @@ public class Area {
     {
         int n=1900;
         boolean b=false;
-        System.out.println("message");
+        System.out.println("hero");
         if(n % 4== 0)
         {
             b=true;
